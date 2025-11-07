@@ -1,0 +1,98 @@
+<!-- NAVBAR COMPLÈTE -->
+    <header class="header shadow-sm">
+      <!-- Barre du haut -->
+      <div class="navbar-top py-2 px-4 d-flex align-items-center justify-content-between flex-wrap">
+        <!-- Logo + titre -->
+        <div class="d-flex align-items-center mb-2 mb-md-0">
+          <img
+            src="assets/madeinsenegal.png"
+            alt="Made in Senegal"
+            width="70"
+            height="70"
+            id="nav-top-logo"
+          />
+          <h1 class="ms-2 mb-0 site-title">Made in Senegal</h1>
+        </div>
+
+        <!-- Barre de recherche -->
+        <form class="d-flex flex-grow-1 mx-4" role="search">
+          <input
+            class="form-control search-input"
+            type="search"
+            placeholder="Rechercher un produit local..."
+            aria-label="Search"
+          />
+          <button class="btn search-btn" type="submit">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </form>
+
+        <!-- Icônes + bouton -->
+        <div class="nav-icons d-flex align-items-center">
+          <a href="#" class="icon-link me-3" title="Mon compte"
+            ><i class="fa-regular fa-user"
+              ><span><i class="fa-solid fa-caret-down"></i></span
+            ></i>
+          </a>
+          <a href="#" class="icon-link me-3" title="Panier"
+            ><i class="fa-solid fa-cart-shopping"></i><span class="cart-count">0</span></a
+          >
+
+          <!-- Bouton Se connecter -->
+          <a routerLink="/login" class="btn btn-login">Se connecter</a>
+        </div>
+      </div>
+
+      <!-- Barre du bas -->
+      <nav class="navbar navbar-expand-lg navbar-bottom">
+        <div class="container-fluid">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse justify-content-center" id="navbarMenu">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" routerLink="/">Accueil</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" routerLink="/produits">Produits</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Catégories
+                </a>
+                <ul class="dropdown-menu ">
+                  <li><a class="dropdown-item" href="#">Alimentation locale</a></li>
+                  <li><a class="dropdown-item" href="#">Produits transformés</a></li>
+                  <li><a class="dropdown-item" href="#">Mode & textile</a></li>
+                  <li><a class="dropdown-item" href="#">Artisanat</a></li>
+                  <li><a class="dropdown-item" href="#">Cosmétiques naturels</a></li>
+                  <li><a class="dropdown-item" href="#">Produits de la mer</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" routerLink="/a-propos">À propos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" routerLink="/contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>

@@ -1,0 +1,169 @@
+* {
+  transition: all 0.3s ease;
+}
+
+/* --- Header amélioré --- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  animation: fadeDown 0.6s ease;
+}
+
+/* Animation d’apparition */
+@keyframes fadeDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.header.sticky {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Barre du haut --- */
+
+
+.navbar-top {
+  background-color: #f7f7f3;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.site-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #02792f;
+  letter-spacing: 1px;
+}
+
+#nav-top-logo {
+  border-radius: 50%;
+  border: 2px solid #02792f;
+  padding: 5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#nav-top-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(2, 121, 47, 0.3);
+}
+
+/* --- Barre de recherche --- */
+.search-input {
+  border: 2px solid #02792f;
+  border-radius: 25px 0 0 25px;
+  padding: 6px 15px;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  border-color: #02792f;
+  box-shadow: 0 0 8px rgba(2, 121, 47, 0.3);
+  outline: none;
+}
+
+.search-btn {
+  border-radius: 0 25px 25px 0;
+  background-color: #02792f;
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  background-color: #025f26;
+}
+
+/* --- Icônes --- */
+.icon-link {
+  font-size: 1.4rem;
+  color: #02792f;
+  transition: transform 0.3s ease, color 0.3s ease;
+  text-decoration: none;
+}
+
+.icon-link:hover {
+  color: #ffb300;
+  transform: scale(1.1);
+}
+
+/* --- Bouton Se connecter --- */
+.btn-login {
+  background: linear-gradient(135deg, #02792f, #03c04a);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  padding: 8px 22px;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(2, 121, 47, 0.3);
+}
+
+.btn-login:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 12px rgba(3, 150, 65, 0.4);
+  background: linear-gradient(135deg, #03c04a, #02792f);
+}
+
+
+
+/* --- Barre du bas --- */
+.navbar-bottom {
+  background-color: #02792f;
+  padding: 0.4rem 0;
+}
+
+.nav-link {
+  position: relative;
+  color: #ffffff !important;
+  font-weight: 500;
+  padding: 0.6rem 1.2rem;
+  text-transform: uppercase;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0%;
+  height: 2px;
+  background: #ffb300;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+
+}
+
+.nav-link:hover::after {
+  width: 60%;
+}
+
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+  .navbar-top {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+
+  .search-input {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .nav-icons {
+    margin-top: 5px;
+    justify-content: center;
+  }
+}

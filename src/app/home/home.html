@@ -1,0 +1,666 @@
+ <!-- background image -->
+    <div id="carouselExampleDark" class="carousel carousel-dark slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleDark"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="10000">
+          <img
+            src="assets/background-mer-pour-les-pecheur-en-afrique.png"
+            class="d-block w-100"
+            alt="..."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Bienvenue sur notre boutique en ligne.</h5>
+            <p>Découvrez nos produits locaux et éthiques.</p>
+          </div>
+        </div>
+        <div class="carousel-item" data-bs-interval="2000">
+          <img src="assets/bg3.png" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Bienvenue sur notre boutique en ligne.</h5>
+            <p>Découvrez nos produits locaux et éthiques.</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="assets/bg2.png" class="d-block w-100" alt="..." />
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Bienvenue sur notre boutique en ligne.</h5>
+            <p>Découvrez nos produits locaux et éthiques.</p>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleDark"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Précédent</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleDark"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Suivant</span>
+      </button>
+    </div>
+
+    <!-- section des produits alimentaires -->
+
+    <!-- SECTION MEILLEURES VENTES -->
+    <section id="meilleures-ventes" class="py-5 text-white">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-4">🌟 Nos Meilleures Ventes</h2>
+        <div class="row g-4 justify-content-center">
+          <!-- Carte 1 -->
+          <div class="col-md-4 col-lg-3">
+            <div class="vente-card p-4">
+              <img src="assets/miel-naturel.png" alt="Miel local" class="vente-icon mb-3" />
+              <h5 class="fw-semibold mb-2">Miel Pur du Sine Saloum</h5>
+              <p class="small">Un goût authentique et naturel</p>
+            </div>
+          </div>
+
+          <!-- Carte 2 -->
+          <div class="col-md-4 col-lg-3">
+            <div class="vente-card p-4">
+              <img src="assets/bissap.jpg" alt="Bissap" class="vente-icon mb-3" />
+              <h5 class="fw-semibold mb-2">Jus de Bissap</h5>
+              <p class="small">Naturellement rafraîchissant</p>
+            </div>
+          </div>
+
+          <!-- Carte 3 -->
+          <div class="col-md-4 col-lg-3">
+            <div class="vente-card p-4">
+              <img src="assets/mangue.jpg" alt="Mangue séchée" class="vente-icon mb-3" />
+              <h5 class="fw-semibold mb-2">Mangues Séchées</h5>
+              <p class="small">Douceur tropicale du Sénégal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PRODUITS  -->
+    <section id="produits" class="py-5 position-relative overflow-hidden">
+      <!-- Fond animé -->
+      <div class="animated-bg"></div>
+
+      <div class="container position-relative" style="z-index: 2">
+        <div class="text-center mb-5 text-white">
+          <h2 class="fw-bold">Nos Produits Locaux</h2>
+          <p class="text-white-50">
+            Découvrez la richesse du terroir sénégalais à travers nos produits 100% locaux et
+            authentiques.
+          </p>
+        </div>
+
+        <!-- Liste scrollable avec ID pour JS -->
+        <div id="produitsScroll" class="produits-scroll d-flex flex-nowrap overflow-auto pb-4">
+          <!-- Produit 1 -->
+          <div class="card produit-card me-3 flex-shrink-0">
+            <img src="assets/miel-naturel.png" class="card-img-top" alt="Miel local" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Miel Pur du Sine Saloum</h5>
+              <p class="card-text text-muted">Produit artisanal et naturel.</p>
+              <span class="prix">8 500 FCFA</span>
+              <div class="d-flex justify-content-center gap-2">
+                <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Produit 2 -->
+          <div class="card produit-card me-3 flex-shrink-0">
+            <img src="assets/bissap.jpg" class="card-img-top" alt="Jus de Bissap" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Jus de Bissap</h5>
+              <p class="card-text text-muted">Rafraîchissant et naturel.</p>
+              <span class="prix">5 000 FCFA</span>
+              <div class="d-flex justify-content-center gap-2">
+                <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Produit 3 -->
+          <div class="card produit-card me-3 flex-shrink-0">
+            <img src="assets/beurre-arachide-.png" class="card-img-top" alt="Beurre d’Arachide" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Beurre d’Arachide</h5>
+              <p class="card-text text-muted">Goûtez l’authenticité du Sénégal.</p>
+              <span class="prix">6 500 FCFA</span>
+              <div class="d-flex justify-content-center gap-2">
+                <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Produit 4 -->
+          <div class="card produit-card me-3 flex-shrink-0">
+            <img src="assets/mangue-s-ch-.png" class="card-img-top" alt="Mangue Séchée" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Mangue Séchée</h5>
+              <p class="card-text text-muted">Douce et pleine de soleil.</p>
+              <span class="prix">4 500 FCFA</span>
+              <div class="d-flex justify-content-center gap-2">
+                <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Produit 5 -->
+          <div class="card produit-card me-3 flex-shrink-0">
+            <img
+              src="assets/poudre-bouye-naturel-.png"
+              class="card-img-top"
+              alt="Poudre de Bouye"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">Poudre de Bouye</h5>
+              <p class="card-text text-muted">Naturelle et vitaminée.</p>
+              <span class="prix">7 000 FCFA</span>
+              <div class="d-flex justify-content-center gap-2">
+                <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+                <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bouton Voir tout -->
+          <div
+            class="voir-tout-card d-flex align-items-center justify-content-center flex-shrink-0"
+          >
+            <a href="/boutique" class="btn btn-voir-tout">
+              Voir tout <i class="fa-solid fa-arrow-right ms-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Flèches de navigation -->
+        <button class="scroll-btn scroll-left" id=""><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="scroll-btn scroll-right"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <!-- Section Alimentation Locale -->
+  <section id="alimentation" class="py-5 position-relative overflow-hidden">
+  <div class="animated-bg"></div>
+
+  <div class="container position-relative" style="z-index: 2">
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold">Produits d’Alimentation Locale</h2>
+      <p class="text-white-50">
+        Savourez la richesse du terroir sénégalais à travers des produits naturels et authentiques.
+      </p>
+    </div>
+
+    <!-- Navigation flèches -->
+    <div class="slider-nav">
+      <a href="#prod1" class="nav-btn left"><i class="fa-solid fa-chevron-left"></i></a>
+      <a href="#prod5" class="nav-btn right"><i class="fa-solid fa-chevron-right"></i></a>
+    </div>
+
+    <!-- Slider horizontal -->
+    <div class="produits-scroll">
+      <div class="produit-card" id="prod1">
+        <img src="assets/mangue.jpg" alt="Mangue" />
+        <div class="card-body text-center">
+          <h5>Mangue</h5>
+          <p class="text-muted">Sucrée et juteuse</p>
+          <span class="prix">8 500 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card" id="prod2">
+        <img src="assets/bissap-local.jpg" alt="Bissap" />
+        <div class="card-body text-center">
+          <h5>Bissap</h5>
+          <p class="text-muted">Naturel et rafraîchissant</p>
+          <span class="prix">5 000 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card" id="prod3">
+        <img src="assets/riz.jpg" alt="Mil du Baol" />
+        <div class="card-body text-center">
+          <h5>Mil du Baol</h5>
+          <p class="text-muted">Riche et nourrissant</p>
+          <span class="prix">7 500 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card" id="prod4">
+        <img src="assets/bouye_fruit_du_baobab_morceaux_1.png" alt="Bouye" />
+        <div class="card-body text-center">
+          <h5>Bouye</h5>
+          <p class="text-muted">Tartes et confitures</p>
+          <span class="prix">12 000 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card" id="prod5">
+        <img src="assets/arachides.jpg" alt="Arachide" />
+        <div class="card-body text-center">
+          <h5>Arachide</h5>
+          <p class="text-muted">Goût unique et naturel</p>
+          <span class="prix">6 000 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Section textile modes et accessoires -->
+<section id="textile" class="py-5 position-relative">
+  <div class="container position-relative">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Mode & Textile Sénégalais</h2>
+      <p class="text-muted">
+        Explorez notre collection de vêtements et accessoires fabriqués localement, alliant
+        tradition et modernité.
+      </p>
+    </div>
+
+    <!-- Slider horizontal -->
+    <div class="produits-scroll">
+      <div class="produit-card">
+        <img src="assets/tissu-wax.png" alt="Wax" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Wax</h5>
+          <p class="card-text text-muted">Élégante et colorée.</p>
+          <span class="prix">8 500 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card">
+        <img src="assets/robes.png" alt="Robe traditionnelle" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Robe Traditionnelle</h5>
+          <p class="card-text text-muted">Classique et moderne.</p>
+          <span class="prix">8 500 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card">
+        <img src="assets/boubou-homme.png" alt="Boubou Homme" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Boubou Homme</h5>
+          <p class="card-text text-muted">Confortable et stylé.</p>
+          <span class="prix">58 500 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="produit-card">
+        <img src="assets/sacs-artisanaux.png" alt="Sac en Wax" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Sac en Wax</h5>
+          <p class="card-text text-muted">Unique et tendance.</p>
+          <span class="prix">78 500 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation flèches pure CSS -->
+    <a href="#textile" class="scroll-left nav-btn"><i class="fa-solid fa-chevron-left"></i></a>
+    <a href="#textile" class="scroll-right nav-btn"><i class="fa-solid fa-chevron-right"></i></a>
+  </div>
+</section>
+
+
+
+    <!-- Section artisanat -->
+    <section id="artisanat" class="py-5">
+      <div class="container position-relative">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Artisanat & Créations Locales</h2>
+          <p class="text-muted">
+            Découvrez le savoir-faire des artisans sénégalais : des pièces uniques qui racontent une
+            histoire.
+          </p>
+        </div>
+
+        <!-- Boutons de navigation -->
+        <div class="slider-nav">
+          <a href="#art1" class="nav-btn left"><i class="fa-solid fa-chevron-left"></i></a>
+          <a href="#art6" class="nav-btn right"><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+
+        <!-- Slider horizontal -->
+        <div class="produits-scroll">
+          <div class="produit-card" id="art1">
+            <img src="assets/statue-en-bois.jpg" alt="Statue en bois" />
+            <div class="card-body text-center">
+              <h5>Statue en Bois</h5>
+              <p class="text-muted">Sculptée à la main par des artisans locaux.</p>
+              <span class="prix">9 000 FCFA</span>
+                <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+              <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            </div>
+
+          </div>
+
+          <div class="produit-card" id="art2">
+            <img src="assets/panier.jpg" alt="Panier en osier" />
+            <div class="card-body text-center">
+              <h5>Panier en Osier</h5>
+              <p class="text-muted">Tressé avec soin à partir de fibres naturelles.</p>
+              <span class="prix">5 500 FCFA</span>
+              <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+              <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            </div>
+
+          </div>
+
+          <div class="produit-card" id="art3">
+            <img src="assets/tableux.jpg" alt="Tableau artisanal" />
+            <div class="card-body text-center">
+              <h5>Tableau Artisanal</h5>
+              <p class="text-muted">Œuvre d’art inspirée de la culture sénégalaise.</p>
+              <span class="prix">13 500 FCFA</span>
+                <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+              <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            </div>
+
+          </div>
+
+          <div class="produit-card" id="art4">
+            <img src="assets/des-diamants-luxueux-de-l-art-numerique.jpg" alt="Bijoux en perles" />
+            <div class="card-body text-center">
+              <h5>Bijoux en Perles</h5>
+              <p class="text-muted">Faits à la main, élégants et colorés.</p>
+              <span class="prix">7 000 FCFA</span>
+                <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+              <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            </div>
+
+          </div>
+          <div class="produit-card" id="art">
+            <img src="assets/des-diamants-luxueux-de-l-art-numerique.jpg" alt="Bijoux en perles" />
+            <div class="card-body text-center">
+              <h5>Bijoux en Perles</h5>
+              <p class="text-muted">Faits à la main, élégants et colorés.</p>
+              <span class="prix">7 000 FCFA</span>
+                <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+              <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            </div>
+
+          </div>
+          <div class="produit-card" id="art6">
+            <img src="assets/des-diamants-luxueux-de-l-art-numerique.jpg" alt="Bijoux en perles" />
+            <div class="card-body text-center">
+              <h5>Bijoux en Perles</h5>
+              <p class="text-muted">Faits à la main, élégants et colorés.</p>
+              <span class="prix">7 000 FCFA</span>
+                <div class="d-flex justify-content-center gap-2">
+              <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+              <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+   <!-- SECTION PRODUITS DE LA MER -->
+<section id="produits-mer" class="py-5 position-relative overflow-hidden">
+  <div class="animated-bg-mer"></div>
+
+  <div class="container position-relative" style="z-index: 2">
+    <div class="text-center mb-5 text-white">
+      <h2 class="fw-bold">Produits de la Mer Sénégalais</h2>
+      <p class="text-white-50">
+        Goûtez à la fraîcheur et à la qualité des produits de la mer pêchés localement.
+      </p>
+    </div>
+
+    <!-- Conteneur scrollable -->
+    <div id="merScroll" class="produits-scroll d-flex flex-nowrap overflow-auto pb-4">
+      <!-- Produit 1 -->
+      <div class="card produit-card me-3 flex-shrink-0">
+        <img src="assets/poisson-cru-sur-le-marche.jpg" class="card-img-top" alt="Poisson frais" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Poisson Frais</h5>
+          <p class="card-text text-muted">Directement de la mer.</p>
+          <span class="prix">15 000 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produit 2 -->
+      <div class="card produit-card me-3 flex-shrink-0">
+        <img src="assets/crevettes-sur-comptoir-du-marche.jpg" class="card-img-top" alt="Crevettes" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Crevettes</h5>
+          <p class="card-text text-muted">Délicieuses et fraîches.</p>
+          <span class="prix">20 000 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produit 3 -->
+      <div class="card produit-card me-3 flex-shrink-0">
+        <img src="assets/hu-tres (1).png" class="card-img-top" alt="Huîtres" />
+        <div class="card-body text-center">
+          <h5 class="card-title">Huîtres</h5>
+          <p class="card-text text-muted">Frais et savoureux.</p>
+          <span class="prix">12 000 FCFA</span>
+          <div class="d-flex justify-content-center gap-2">
+            <button class="btn btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="btn btn-fav"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bouton Voir tout -->
+      <div class="voir-tout-card d-flex align-items-center justify-content-center flex-shrink-0">
+        <a href="#" class="btn btn-voir-tout">
+          Voir tous les produits <i class="fa-solid fa-arrow-right ms-2"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Flèches navigation -->
+    <button class="scroll-btn scroll-left"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="scroll-btn scroll-right"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+</section>
+
+
+    <!-- Sections cosmétiques  -->
+   <!-- Sections cosmétiques -->
+<section id="produits-cosmetiques" class="py-5 position-relative overflow-hidden">
+  <div class="container position-relative">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Produits Cosmétiques Sénégalais</h2>
+      <p class="text-muted">Découvrez notre gamme de produits cosmétiques naturels.</p>
+    </div>
+
+    <!-- Slider horizontal -->
+    <div class="produits-scroll-cosmetiques">
+      <div class="produit-item">
+        <img src="assets/cr-me-visage.png" alt="Crème Visage" />
+        <h5>Crème Visage</h5>
+        <span class="prix">15 000 FCFA</span>
+        <div class="d-flex justify-content-center gap-2">
+          <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+          <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+        </div>
+      </div>
+
+      <div class="produit-item">
+        <img src="assets/huile-d-argan.png" alt="Huile d'Argan" />
+        <h5>Huile d'Argan</h5>
+        <span class="prix">12 000 FCFA</span>
+        <div class="d-flex justify-content-center gap-2">
+          <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+          <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+        </div>
+      </div>
+
+      <div class="produit-item">
+        <img src="assets/masque-cheveux.png" alt="Masque Cheveux" />
+        <h5>Masque Cheveux</h5>
+        <span class="prix">10 000 FCFA</span>
+        <div class="d-flex justify-content-center gap-2">
+          <button class="btn-add"><i class="fa-solid fa-cart-shopping"></i></button>
+          <button class="btn-fav"><i class="fa-regular fa-heart"></i></button>
+        </div>
+      </div>
+
+      <!-- Ajoute autant de produits que nécessaire -->
+    </div>
+
+    <!-- Flèches de navigation -->
+    <a href="#produit1" class="nav-btn left"><i class="fa-solid fa-chevron-left"></i></a>
+    <a href="#produit3" class="nav-btn right"><i class="fa-solid fa-chevron-right"></i></a>
+  </div>
+</section>
+
+<!-- SECTION TÉMOIGNAGES CLIENTS -->
+<section id="temoignages" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-5 text-success">
+      💬 Témoignages de Nos Clients
+    </h2>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Témoignage 1 -->
+      <div class="col-md-4">
+        <div class="temoignage-card p-4">
+          <img
+            src="assets/t-moignage-une-photo-cliente-satisfaite-s-n-galais.png"
+            alt="Client 1"
+            class="temoignage-img mb-3"
+          />
+          <p class="fst-italic">
+            “Des produits locaux d’une qualité exceptionnelle ! Le miel est délicieux 🍯.”
+          </p>
+          <h6 class="fw-semibold mt-3">Awa Ndiaye</h6>
+          <small class="text-muted">Dakar, Sénégal</small>
+           <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+
+        </div>
+      </div>
+
+      <!-- Témoignage 2 -->
+      <div class="col-md-4">
+        <div class="temoignage-card p-4">
+          <img
+            src="assets/t-moignage-une-photo-cliente-satisfaite-s-n-galais (1).png"
+            alt="Client 2"
+            class="temoignage-img mb-3"
+          />
+          <p class="fst-italic">
+            “J’adore la plateforme Made in Senegal. On y retrouve tout le savoir-faire local 🇸🇳.”
+          </p>
+          <h6 class="fw-semibold mt-3">Mamadou Diop</h6>
+          <small class="text-muted">Saint-Louis</small>
+           <p><i class="fa-solid fa-star"></i></p>
+        </div>
+
+      </div>
+
+      <!-- Témoignage 3 -->
+      <div class="col-md-4">
+        <div class="temoignage-card p-4">
+          <img
+            src="assets/t-moignage-un-photo-client-satisfait-s-n-galaise-a.png"
+            alt="Client 3"
+            class="temoignage-img mb-3"
+          />
+          <p class="fst-italic">
+            “Service rapide, produits naturels, je recommande vivement 🌿.”
+          </p>
+          <h6 class="fw-semibold mt-3">Fatou Sarr</h6>
+          <small class="text-muted">Thiès</small>
+          <p><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
